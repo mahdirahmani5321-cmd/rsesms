@@ -13,6 +13,9 @@
                 <li class="nav-item">
                     <a class="nav-link" aria-current="page" href="./about.php">About</a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="./contact.php">Contact</a>
+                </li>
             </ul>
             <a href="./login.php" class="btn btn-primary" >Login</a>
             </div>
