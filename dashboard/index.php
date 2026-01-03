@@ -44,7 +44,7 @@
         </div>
 
         <!-- Students Card -->
-        <!-- <div class="col-md-3">
+        <div class="col-md-3">
             <div class="card text-white bg-success shadow-sm">
                 <div class="card-body d-flex justify-content-between align-items-center">
                     <div>
@@ -59,10 +59,10 @@
                     <a href="./students.php" class="text-white text-decoration-none">View Details</a>
                 </div>
             </div>
-        </div> -->
+        </div>
 
         <!-- Products Card -->
-        <!-- <div class="col-md-3">
+        <div class="col-md-3">
             <div class="card text-white bg-warning shadow-sm">
                 <div class="card-body d-flex justify-content-between align-items-center">
                     <div>
@@ -77,10 +77,10 @@
                     <a href="./products.php" class="text-white text-decoration-none">View Details</a>
                 </div>
             </div>
-        </div> -->
+        </div>
 
         <!-- Categories Card -->
-        <!-- <div class="col-md-3">
+        <div class="col-md-3">
             <div class="card text-white bg-danger shadow-sm">
                 <div class="card-body d-flex justify-content-between align-items-center">
                     <div>
@@ -95,11 +95,11 @@
                     <a href="./product_category.php" class="text-white text-decoration-none">View Details</a>
                 </div>
             </div>
-        </div> -->
+        </div>
     </div>
 
     <!-- Quick Links / Shortcuts -->
-    <!-- <div class="row mt-5">
+    <div class="row mt-5">
         <div class="col-md-3">
             <a href="./products.php" class="btn btn-primary w-100 py-3 shadow-sm mb-3">
                 <i class="bi bi-box-seam me-2"></i> Manage Products
@@ -120,7 +120,7 @@
                 <i class="bi bi-tags-fill me-2"></i> Manage Categories
             </a>
         </div>
-    </div> -->
+    </div>
 </div>
 
 <?php include("./components/Foot.php") ?>

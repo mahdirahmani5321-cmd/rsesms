@@ -53,10 +53,10 @@
                                     <i class="bi bi-pencil-square"></i>
                                 </button>
                                 
-                                <!-- Update Password Button -->
-                                <!-- <button class="btn btn-info btn-sm" data-bs-toggle="modal" data-bs-target="#editPasswordModal<?php echo $row['user_id']; ?>">
+                                <!-- Edit Button -->
+                                <button class="btn btn-info btn-sm" data-bs-toggle="modal" data-bs-target="#editPasswordModal<?php echo $row['user_id']; ?>">
                                     <i class="bi bi-key"></i>
-                                </button> -->
+                                </button>
 
                                 <!-- Delete Button -->
                                 <a href="./users_functions.php?delete_id=<?php echo $row['user_id']; ?>" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to deactivate this user?')">

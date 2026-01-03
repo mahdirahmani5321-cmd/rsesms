@@ -1,7 +1,7 @@
 <div class="custom-container">
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
-            <a class="navbar-brand" href="#">RSESMS</a>
+            <a class="navbar-brand" href="#">Navbar</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
             </button>
@@ -12,9 +12,6 @@
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" aria-current="page" href="./about.php">About</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" aria-current="page" href="./contact.php">Contact</a>
                 </li>
             </ul>
             <a href="./login.php" class="btn btn-primary" >Login</a>
